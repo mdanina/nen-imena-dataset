@@ -1,0 +1,19 @@
+{
+    "id":  "magdadanina/russian-names-eda",
+    "title":  "Russian Names EDA",
+    "code_file":  "exploring-russian-names.ipynb",
+    "language":  "python",
+    "kernel_type":  "notebook",
+    "is_private":  "false",
+    "enable_gpu":  "false",
+    "enable_internet":  "false",
+    "dataset_sources":  [
+                            "magdadanina/russian-names-nen"
+                        ],
+    "competition_sources":  [
+
+                            ],
+    "kernel_sources":  [
+
+                       ]
+}
